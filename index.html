@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JARVIS Ultimate Showcase</title>
+
+    <meta name="description"
+        content="JARVIS Ultimate AI Assistant - L'assistant intelligent nouvelle génération.">
+
+    <meta name="keywords"
+        content="Jarvis, IA, Assistant, AI, Intelligence Artificielle, Automation">
+
+    <meta name="author" content="JARVIS">
+
+    <meta name="theme-color" content="#00d9ff">
+
+    <link rel="icon" href="assets/icons/favicon.png">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <!-- GSAP -->
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+    <!-- ThreeJS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- ===================================================== -->
+
+<!-- LOADER -->
+
+<!-- ===================================================== -->
+
+<div id="loader">
+
+    <div class="loader-logo">
+
+        JARVIS
+
+    </div>
+
+    <div class="loader-subtitle">
+
+        Ultimate AI Assistant
+
+    </div>
+
+    <div class="loader-progress">
+
+        <div id="loaderBar"></div>
+
+    </div>
+
+    <div id="loaderText">
+
+        Initialisation...
+
+    </div>
+
+</div>
+
+<!-- ===================================================== -->
+
+<!-- BACKGROUND -->
+
+<!-- ===================================================== -->
+
+<div id="background-grid"></div>
+
+<div id="background-glow"></div>
+
+<div id="particles-background"></div>
+
+<!-- ===================================================== -->
+
+<!-- HEADER -->
+
+<!-- ===================================================== -->
+
+<header id="header">
+
+    <div class="logo">
+
+        <span>JARVIS</span>
+
+    </div>
+
+    <nav>
+
+        <a href="#home">Accueil</a>
+
+        <a href="#features">Fonctionnalités</a>
+
+        <a href="#showcase">Démonstration</a>
+
+        <a href="#installation">Installation</a>
+
+        <a href="#documentation">Documentation</a>
+
+        <a href="#faq">FAQ</a>
+
+        <a href="#support">Support</a>
+
+        <a href="#download">Téléchargement</a>
+
+    </nav>
+
+    <div class="header-buttons">
+
+        <button class="btn-secondary">
+
+            Documentation
+
+        </button>
+
+        <button class="btn-primary">
+
+            Télécharger
+
+        </button>
+
+    </div>
+
+</header>
+
+<!-- ===================================================== -->
+
+<!-- HERO -->
+
+<!-- ===================================================== -->
+
+<section id="home">
+
+    <div class="hero-left">
+
+        <h1>
+
+            JARVIS
+
+        </h1>
+
+        <h2>
+
+            Ultimate AI Assistant
+
+        </h2>
+
+        <p>
+
+            Automatisez votre ordinateur, améliorez votre
+            productivité et profitez d'une intelligence
+            artificielle moderne capable de vous assister
+            au quotidien.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="btn-primary">
+
+                Découvrir
+
+            </button>
+
+            <button class="btn-secondary">
+
+                Télécharger
+
+            </button>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+
+                <h3>80+</h3>
+
+                <span>Fonctionnalités</span>
+
+            </div>
+
+            <div>
+
+                <h3>40+</h3>
+
+                <span>Modules</span>
+
+            </div>
+
+            <div>
+
+                <h3>100%</h3>
+
+                <span>Personnalisable</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <div id="sphereContainer">
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================================== -->
+<!-- WHY JARVIS -->
+<!-- ===================================================== -->
+
+<section id="why">
+
+    <div class="section-title">
+
+        <span class="section-tag">
+            POURQUOI JARVIS
+        </span>
+
+        <h2>
+
+            Un assistant conçu pour vous faire gagner du temps.
+
+        </h2>
+
+        <p>
+
+            JARVIS centralise l'intelligence artificielle, l'automatisation,
+            l'organisation et la productivité dans une seule interface
+            moderne.
+
+        </p>
+
+    </div>
+
+    <div class="why-grid">
+
+        <article class="why-card">
+
+            <div class="card-icon">⚡</div>
+
+            <h3>Automatisation</h3>
+
+            <p>
+
+                Automatisez les tâches répétitives afin de vous concentrer
+                sur ce qui compte réellement.
+
+            </p>
+
+        </article>
+
+        <article class="why-card">
+
+            <div class="card-icon">🧠</div>
+
+            <h3>IA Moderne</h3>
+
+            <p>
+
+                Exploitez différents modèles d'intelligence artificielle
+                depuis une seule interface.
+
+            </p>
+
+        </article>
+
+        <article class="why-card">
+
+            <div class="card-icon">🎙</div>
+
+            <h3>Assistant Vocal</h3>
+
+            <p>
+
+                Contrôlez votre ordinateur naturellement grâce à la voix.
+
+            </p>
+
+        </article>
+
+        <article class="why-card">
+
+            <div class="card-icon">📂</div>
+
+            <h3>Organisation</h3>
+
+            <p>
+
+                Centralisez vos fichiers, notes, rappels et projets.
+
+            </p>
+
+        </article>
+
+        <article class="why-card">
+
+            <div class="card-icon">💻</div>
+
+            <h3>Développement</h3>
+
+            <p>
+
+                Aide à la programmation, génération de code et explications.
+
+            </p>
+
+        </article>
+
+        <article class="why-card">
+
+            <div class="card-icon">🔒</div>
+
+            <h3>Sécurité</h3>
+
+            <p>
+
+                Une architecture pensée pour protéger vos données et votre
+                environnement de travail.
+
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- FEATURES -->
+<!-- ===================================================== -->
+
+<section id="features">
+
+    <div class="section-title">
+
+        <span class="section-tag">
+
+            FONCTIONNALITÉS
+
+        </span>
+
+        <h2>
+
+            Plus de 100 fonctionnalités réunies dans une seule plateforme.
+
+        </h2>
+
+    </div>
+
+    <div class="feature-search">
+
+        <input
+            type="text"
+            placeholder="Rechercher une fonctionnalité...">
+
+    </div>
+
+    <div class="feature-filter">
+
+        <button class="active">Toutes</button>
+        <button>IA</button>
+        <button>Productivité</button>
+        <button>Automatisation</button>
+        <button>Développement</button>
+        <button>Vision</button>
+        <button>Audio</button>
+        <button>Internet</button>
+
+    </div>
+
+    <div class="feature-grid">
+
+        <article class="feature-card">
+
+            <div class="feature-icon">
+
+                🤖
+
+            </div>
+
+            <h3>
+
+                Assistant Intelligent
+
+            </h3>
+
+            <p>
+
+                Conversation intelligente, aide, analyse,
+                rédaction et assistance quotidienne.
+
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <div class="feature-icon">
+
+                📄
+
+            </div>
+
+            <h3>
+
+                Analyse PDF
+
+            </h3>
+
+            <p>
+
+                Résumez rapidement vos documents.
+
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <div class="feature-icon">
+
+                🌐
+
+            </div>
+
+            <h3>
+
+                Traduction
+
+            </h3>
+
+            <p>
+
+                Traduisez instantanément vos textes.
+
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <div class="feature-icon">
+
+                💡
+
+            </div>
+
+            <h3>
+
+                Automatisation
+
+            </h3>
+
+            <p>
+
+                Automatisez des centaines de tâches.
+
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <div class="feature-icon">
+
+                📸
+
+            </div>
+
+            <h3>
+
+                Vision IA
+
+            </h3>
+
+            <p>
+
+                Analyse d'images et reconnaissance.
+
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <div class="feature-icon">
+
+                💻
+
+            </div>
+
+            <h3>
+
+                Développement
+
+            </h3>
+
+            <p>
+
+                Génération de code et assistance.
+
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <div class="feature-icon">
+
+                🎵
+
+            </div>
+
+            <h3>
+
+                Multimédia
+
+            </h3>
+
+            <p>
+
+                Contrôlez votre musique et vos vidéos.
+
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <div class="feature-icon">
+
+                ⚙
+
+            </div>
+
+            <h3>
+
+                Personnalisation
+
+            </h3>
+
+            <p>
+
+                Adaptez totalement votre expérience.
+
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- SHOWCASE -->
+<!-- ===================================================== -->
+
+<section id="showcase">
+
+    <div class="section-title">
+
+        <span class="section-tag">
+
+            DÉMONSTRATION
+
+        </span>
+
+        <h2>
+
+            Découvrez JARVIS en action.
+
+        </h2>
+
+    </div>
+
+    <div class="demo-window">
+
+        <div class="demo-header">
+
+            JARVIS LIVE
+
+        </div>
+
+        <div class="demo-chat">
+
+            <div class="user-message">
+
+                Ouvre Visual Studio Code
+
+            </div>
+
+            <div class="ai-message">
+
+                ✔ Visual Studio Code est en cours d'ouverture...
+
+            </div>
+
+            <div class="user-message">
+
+                Résume ce document PDF.
+
+            </div>
+
+            <div class="ai-message">
+
+                ✔ Résumé terminé.
+
+            </div>
+
+            <div class="user-message">
+
+                Traduis ce texte en anglais.
+
+            </div>
+
+            <div class="ai-message">
+
+                ✔ Traduction terminée.
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================================== -->
+<!-- INSTALLATION -->
+<!-- ===================================================== -->
+
+<section id="installation">
+
+    <div class="section-title">
+
+        <span class="section-tag">
+
+            INSTALLATION
+
+        </span>
+
+        <h2>
+
+            Installation simple et guidée
+
+        </h2>
+
+        <p>
+
+            Quelques étapes suffisent pour installer JARVIS et commencer à
+            l'utiliser.
+
+        </p>
+
+    </div>
+
+    <div class="installation-timeline">
+
+        <div class="install-step">
+
+            <div class="step-number">01</div>
+
+            <h3>Télécharger</h3>
+
+            <p>
+
+                Téléchargez le fichier
+                <strong>jarvis-app-complet.zip</strong>.
+
+            </p>
+
+        </div>
+
+        <div class="install-step">
+
+            <div class="step-number">02</div>
+
+            <h3>Extraire</h3>
+
+            <p>
+
+                Extrayez complètement le contenu de l'archive.
+
+            </p>
+
+        </div>
+
+        <div class="install-step">
+
+            <div class="step-number">03</div>
+
+            <h3>Construire</h3>
+
+            <p>
+
+                Lancez
+                <strong>CONSTRUIRE_JARVIS.bat</strong>
+                en administrateur.
+
+            </p>
+
+        </div>
+
+        <div class="install-step">
+
+            <div class="step-number">04</div>
+
+            <h3>Configuration</h3>
+
+            <p>
+
+                Suivez simplement les étapes affichées.
+
+            </p>
+
+        </div>
+
+        <div class="install-step">
+
+            <div class="step-number">05</div>
+
+            <h3>Premier lancement</h3>
+
+            <p>
+
+                Lancez JARVIS et profitez de toutes ses fonctionnalités.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- DOWNLOAD -->
+<!-- ===================================================== -->
+
+<section id="download">
+
+    <div class="section-title">
+
+        <span class="section-tag">
+
+            TÉLÉCHARGEMENT
+
+        </span>
+
+        <h2>
+
+            Téléchargez la dernière version
+
+        </h2>
+
+    </div>
+
+    <div class="download-card">
+
+        <h2>
+
+            JARVIS Ultimate
+
+        </h2>
+
+        <p>
+
+            Stable Version
+
+        </p>
+
+        <ul>
+
+            <li>✔ Installation guidée</li>
+
+            <li>✔ Documentation complète</li>
+
+            <li>✔ Support intégré</li>
+
+            <li>✔ Mises à jour</li>
+
+        </ul>
+
+        <button class="download-main">
+
+            Télécharger
+
+            <br>
+
+            jarvis-app-complet.zip
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- DOCUMENTATION -->
+<!-- ===================================================== -->
+
+<section id="documentation">
+
+    <div class="section-title">
+
+        <span class="section-tag">
+
+            DOCUMENTATION
+
+        </span>
+
+        <h2>
+
+            Une documentation complète
+
+        </h2>
+
+    </div>
+
+    <div class="documentation-grid">
+
+        <article>
+
+            <h3>Installation</h3>
+
+            <p>
+
+                Guide détaillé.
+
+            </p>
+
+        </article>
+
+        <article>
+
+            <h3>Configuration</h3>
+
+            <p>
+
+                Paramétrage complet.
+
+            </p>
+
+        </article>
+
+        <article>
+
+            <h3>Utilisation</h3>
+
+            <p>
+
+                Tutoriels.
+
+            </p>
+
+        </article>
+
+        <article>
+
+            <h3>Dépannage</h3>
+
+            <p>
+
+                Solutions aux problèmes courants.
+
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- FAQ -->
+<!-- ===================================================== -->
+
+<section id="faq">
+
+    <div class="section-title">
+
+        <span class="section-tag">
+
+            FAQ
+
+        </span>
+
+        <h2>
+
+            Questions fréquentes
+
+        </h2>
+
+    </div>
+
+    <div class="faq-container">
+
+        <details>
+
+            <summary>
+
+                Comment installer JARVIS ?
+
+            </summary>
+
+            <p>
+
+                Téléchargez le ZIP, extrayez-le puis lancez
+                CONSTRUIRE_JARVIS.bat en administrateur.
+
+            </p>
+
+        </details>
+
+        <details>
+
+            <summary>
+
+                Faut-il une connexion Internet ?
+
+            </summary>
+
+            <p>
+
+                Certaines fonctionnalités peuvent fonctionner localement,
+                d'autres nécessitent une connexion.
+
+            </p>
+
+        </details>
+
+        <details>
+
+            <summary>
+
+                Comment effectuer une mise à jour ?
+
+            </summary>
+
+            <p>
+
+                Téléchargez la dernière version puis suivez le guide
+                d'installation.
+
+            </p>
+
+        </details>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- SUPPORT -->
+<!-- ===================================================== -->
+
+<section id="support">
+
+    <div class="section-title">
+
+        <span class="section-tag">
+
+            SUPPORT
+
+        </span>
+
+        <h2>
+
+            Besoin d'aide ?
+
+        </h2>
+
+    </div>
+
+    <div class="support-box">
+
+        <input
+            type="text"
+            placeholder="Décrivez votre problème...">
+
+        <button>
+
+            Rechercher
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- ROADMAP -->
+<!-- ===================================================== -->
+
+<section id="roadmap">
+
+    <div class="section-title">
+
+        <span class="section-tag">
+
+            ROADMAP
+
+        </span>
+
+        <h2>
+
+            Évolution du projet
+
+        </h2>
+
+    </div>
+
+    <div class="roadmap">
+
+        <div>
+
+            ✔ Version actuelle
+
+        </div>
+
+        <div>
+
+            ➜ Interface 3D
+
+        </div>
+
+        <div>
+
+            ➜ Assistant avancé
+
+        </div>
+
+        <div>
+
+            ➜ Nouveaux modules
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================================== -->
+<!-- JARVIS AI ASSISTANT -->
+<!-- ===================================================== -->
+
+<div id="jarvisAssistant">
+
+    <div class="assistant-header">
+
+        <div class="assistant-logo">
+
+            J
+
+        </div>
+
+        <div>
+
+            <h3>JARVIS Assistant</h3>
+
+            <span>En ligne</span>
+
+        </div>
+
+        <button id="assistantClose">
+
+            ✕
+
+        </button>
+
+    </div>
+
+    <div class="assistant-body">
+
+        <div class="assistant-message ai">
+
+            Bonjour 👋
+
+            Je suis l'assistant de JARVIS.
+
+            Posez-moi une question concernant
+            l'installation,
+            les fonctionnalités,
+            la documentation
+            ou le téléchargement.
+
+        </div>
+
+    </div>
+
+    <div class="assistant-suggestions">
+
+        <button>
+
+            Installation
+
+        </button>
+
+        <button>
+
+            Fonctionnalités
+
+        </button>
+
+        <button>
+
+            Documentation
+
+        </button>
+
+        <button>
+
+            FAQ
+
+        </button>
+
+    </div>
+
+    <div class="assistant-input">
+
+        <input
+            type="text"
+            placeholder="Écrivez votre question...">
+
+        <button>
+
+            Envoyer
+
+        </button>
+
+    </div>
+
+</div>
+
+<button id="assistantButton">
+
+    J
+
+</button>
+
+<!-- ===================================================== -->
+<!-- NEWSLETTER -->
+<!-- ===================================================== -->
+
+<section id="newsletter">
+
+    <div class="newsletter-box">
+
+        <h2>
+
+            Restez informé
+
+        </h2>
+
+        <p>
+
+            Recevez les nouveautés,
+            les mises à jour
+            et les nouvelles fonctionnalités.
+
+        </p>
+
+        <form>
+
+            <input
+                type="email"
+                placeholder="Votre adresse email">
+
+            <button>
+
+                S'abonner
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- FOOTER -->
+<!-- ===================================================== -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<h2>
+
+JARVIS
+
+</h2>
+
+<p>
+
+Ultimate AI Assistant
+
+</p>
+
+</div>
+
+<div>
+
+<h3>
+
+Navigation
+
+</h3>
+
+<a href="#home">Accueil</a>
+
+<a href="#features">Fonctionnalités</a>
+
+<a href="#download">Téléchargement</a>
+
+<a href="#documentation">Documentation</a>
+
+</div>
+
+<div>
+
+<h3>
+
+Support
+
+</h3>
+
+<a href="#faq">FAQ</a>
+
+<a href="#support">Support</a>
+
+<a href="#installation">Installation</a>
+
+</div>
+
+<div>
+
+<h3>
+
+Projet
+
+</h3>
+
+<a href="#roadmap">
+
+Roadmap
+
+</a>
+
+<a href="#showcase">
+
+Démonstration
+
+</a>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+
+© 2026 JARVIS Ultimate Showcase
+
+Tous droits réservés.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ===================================================== -->
+<!-- BACK TO TOP -->
+<!-- ===================================================== -->
+
+<button id="backToTop">
+
+↑
+
+</button>
+
+<!-- ===================================================== -->
+<!-- MOBILE MENU -->
+<!-- ===================================================== -->
+
+<div id="mobileMenu">
+
+<a href="#home">
+
+Accueil
+
+</a>
+
+<a href="#features">
+
+Fonctionnalités
+
+</a>
+
+<a href="#showcase">
+
+Démonstration
+
+</a>
+
+<a href="#download">
+
+Téléchargement
+
+</a>
+
+<a href="#documentation">
+
+Documentation
+
+</a>
+
+<a href="#faq">
+
+FAQ
+
+</a>
+
+<a href="#support">
+
+Support
+
+</a>
+
+</div>
+
+<!-- ===================================================== -->
+<!-- NOTIFICATION -->
+<!-- ===================================================== -->
+
+<div id="notification">
+
+Téléchargement prêt.
+
+</div>
+
+<!-- ===================================================== -->
+<!-- AUDIO -->
+<!-- ===================================================== -->
+
+<audio
+id="clickSound"
+preload="auto">
+
+<source
+src="assets/audio/click.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<!-- ===================================================== -->
+<!-- JAVASCRIPT -->
+<!-- ===================================================== -->
+
+<script src="assets/js/app.js"></script>
+
+</body>
+
+</html>
