@@ -6,14 +6,14 @@ Prototype web de jeu coopératif fantastique en réalité augmentée, conçu en 
 
 Le jeu est un site statique. Dans le dépôt, ouvre :
 
-\`games/echo-arena/index.html\`
+`games/echo-arena/index.html`
 
 Pour le publier avec GitHub Pages :
 
 1. Ouvre les paramètres du dépôt **jarvis4925/JARVIS**.
 2. Va dans **Pages**.
-3. Choisis la branche \`main\` et le dossier \`/(root)\`, puis enregistre.
-4. Après publication, ouvre l'adresse Pages du dépôt, puis ajoute \`games/echo-arena/\` à la fin de l'URL.
+3. Choisis la branche `main` et le dossier `/(root)`, puis enregistre.
+4. Après publication, ouvre l'adresse Pages du dépôt, puis ajoute `games/echo-arena/` à la fin de l'URL.
 
 Le site principal de JARVIS à la racine du dépôt reste inchangé.
 
